@@ -1,0 +1,92 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1e1e2f;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    background-color: #2a2a40;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.scoreboard{
+    display: flex;
+    justify-content: space-around;
+    background-color: #3f3f5a;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.score-box h2{
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #a8a8c0;
+}
+
+.score-box p{
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.message-board{
+    font-size: 1.2rem;
+    min-height: 30px;
+    color: #ffcc00;
+}
+
+.controls{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+button{
+    padding: 15px 20px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff6b6b;
+    color: white;
+    font-weight: bold;
+    transition: transform 0.1s, backround-color 0.2s;
+}
+
+button:hover{
+    background-color: #ff4c4c;
+    transform: translateY(-2px);
+}
+
+button:active{
+    transform: translateY(1px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
